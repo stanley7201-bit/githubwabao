@@ -7,6 +7,7 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #001 | [Inkworks](https://github.com/Moh4696/inkworks-skill)（MIT 授權） | [寶妹一鍵安裝_Inkworks.cmd](001_inkworks/寶妹一鍵安裝_Inkworks.cmd) | `8769b7d`（寶妹審查過的版本） |
 | #002 | [make-the-film](https://github.com/JamesDimachkie/make-the-film)（Apache-2.0 授權） | [寶妹一鍵安裝_make-the-film.cmd](002_make-the-film/寶妹一鍵安裝_make-the-film.cmd) | `1a0c9f5`（寶妹審查過的版本） |
 | #003 | [clean-your-phone](https://github.com/Mingo07-dev/Clean_your_phone)（MIT 授權） | [寶妹一鍵安裝_clean-your-phone.cmd](003_clean_your_phone/寶妹一鍵安裝_clean-your-phone.cmd) | `3441f35`（寶妹審查過的版本） |
+| #005 | [persona-loop](https://github.com/Eas00000n/persona-loop)（MIT 授權） | [寶妹一鍵安裝_persona-loop.cmd](005_persona_loop/寶妹一鍵安裝_persona-loop.cmd) | `9446167`（寶妹審查過的版本） |
 
 ## 怎麼用
 1. 點上面的安裝檔 → 右上角「Download raw file」下載。
