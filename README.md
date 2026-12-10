@@ -11,6 +11,7 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #006 | [slideshow](https://github.com/eduardo-de-bastiani/slideshow-skill)（MIT 授權） | [寶妹一鍵安裝_slideshow.cmd](006_slideshow/寶妹一鍵安裝_slideshow.cmd) | `8791920`（寶妹審查過的版本） |
 | #007 | [quantum-safe](https://github.com/DrCintas/quantum-safe)（MIT 授權） | [寶妹一鍵安裝_quantum-safe.cmd](007_quantum_safe/寶妹一鍵安裝_quantum-safe.cmd) | `bd93c57`（寶妹審查過的版本） |
 | #008 | [experience-engine](https://github.com/Justin-sky/experience-engine-skill)（MIT 授權） | [寶妹一鍵安裝_experience-engine.cmd](008_experience_engine/寶妹一鍵安裝_experience-engine.cmd) | `9bf1a6a`（寶妹審查過的版本） |
+| #009 | [icon-design](https://github.com/Jaksenc/icon-design)（MIT 授權） | [寶妹一鍵安裝_icon-design.cmd](009_icon_design/寶妹一鍵安裝_icon-design.cmd) | `da41f91`（寶妹審查過的版本） |
 
 ## 怎麼用
 1. 點上面的安裝檔 → 右上角「Download raw file」下載。
