@@ -15,6 +15,7 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #010 | [pixelcore](https://github.com/xikhar/pixelcore)（MIT 授權） | [寶妹一鍵安裝_pixelcore.cmd](010_pixelcore/寶妹一鍵安裝_pixelcore.cmd) | `d6ed15e`（寶妹審查過的版本） |
 | #011 | [taste-atlas 品味地圖](https://github.com/Richard5087/taste-atlas)（MIT 授權） | [寶妹一鍵安裝_taste-atlas.cmd](011_taste_atlas/寶妹一鍵安裝_taste-atlas.cmd) | `5373e20`（寶妹審查過的版本；這一集是整個資料夾放到 `使用者資料夾\taste-atlas`，在那個資料夾打開 AI 工具使用） |
 | #012 | [true-story-video 真實故事影片](https://github.com/EH-bitcoin/true-story-video)（MIT 授權） | [寶妹一鍵安裝_true-story-video.cmd](012_true_story_video/寶妹一鍵安裝_true-story-video.cmd) | `80d23ce`（寶妹審查過的版本；只抓技能資料夾 11 個檔，逐檔核對指紋） |
+| #013 | [jp-localization 遊戲日文化](https://github.com/higesho/jp-localization-skill)（CC0 公眾領域） | [寶妹一鍵安裝_jp-localization.cmd](013_jp_localization/寶妹一鍵安裝_jp-localization.cmd) | `8266362`（寶妹審查過的版本；純說明文件 9 個檔，逐檔核對指紋） |
 
 ## 怎麼用
 1. 點上面的安裝檔 → 右上角「Download raw file」下載。
