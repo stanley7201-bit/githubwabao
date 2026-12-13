@@ -17,6 +17,7 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #012 | [true-story-video 真實故事影片](https://github.com/EH-bitcoin/true-story-video)（MIT 授權） | [寶妹一鍵安裝_true-story-video.cmd](012_true_story_video/寶妹一鍵安裝_true-story-video.cmd) | `80d23ce`（寶妹審查過的版本；只抓技能資料夾 11 個檔，逐檔核對指紋） |
 | #013 | [jp-localization 遊戲日文化](https://github.com/higesho/jp-localization-skill)（CC0 公眾領域） | [寶妹一鍵安裝_jp-localization.cmd](013_jp_localization/寶妹一鍵安裝_jp-localization.cmd) | `8266362`（寶妹審查過的版本；純說明文件 9 個檔，逐檔核對指紋） |
 | #014 | [free-model-rotation 免費模型輪替](https://github.com/tadshino/free-model-rotation-skill-for-ai-agents)（MIT 授權） | [寶妹一鍵安裝_free-model-rotation.cmd](014_free_model_rotation/寶妹一鍵安裝_free-model-rotation.cmd) | `eea82da`（寶妹審查過的版本；純說明文件 2 個檔，逐檔核對指紋） |
+| #015 | [mini-game-video 小遊戲宣傳片](https://github.com/springwall/mini-game-video-skill)（MIT 授權） | [寶妹一鍵安裝_mini-game-video.cmd](015_mini_game_video/寶妹一鍵安裝_mini-game-video.cmd) | `1be3022`（寶妹審查過的版本；純說明文件 3 個檔，逐檔核對指紋） |
 
 ## 怎麼用
 1. 點上面的安裝檔 → 右上角「Download raw file」下載。
