@@ -19,6 +19,7 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #014 | [free-model-rotation 免費模型輪替](https://github.com/tadshino/free-model-rotation-skill-for-ai-agents)（MIT 授權） | [寶妹一鍵安裝_free-model-rotation.cmd](014_free_model_rotation/寶妹一鍵安裝_free-model-rotation.cmd) | `eea82da`（寶妹審查過的版本；純說明文件 2 個檔，逐檔核對指紋） |
 | #015 | [mini-game-video 小遊戲宣傳片](https://github.com/springwall/mini-game-video-skill)（MIT 授權） | [寶妹一鍵安裝_mini-game-video.cmd](015_mini_game_video/寶妹一鍵安裝_mini-game-video.cmd) | `1be3022`（寶妹審查過的版本；純說明文件 3 個檔，逐檔核對指紋） |
 | #016 | [banana3-3d-poster 立體海報](https://github.com/maobao-ai/banana3-3d-poster)（MIT 授權） | [寶妹一鍵安裝_banana3-3d-poster.cmd](016_banana3_poster/寶妹一鍵安裝_banana3-3d-poster.cmd) | `1985cb2`（寶妹審查過的版本；說明與參考文件加 4 支小程式共 8 個檔，逐檔核對指紋；拆層要用特定出圖工具、影片渲染要另裝程式，非寶妹審查） |
+| #017 | [video-code-studio 影片技能總覽](https://github.com/zhenbai123/GPT-code-video-skills)（MIT 授權） | [寶妹一鍵安裝_video-code-studio.cmd](017_video_code_studio/寶妹一鍵安裝_video-code-studio.cmd) | `ef323ef`（寶妹審查過的版本；說明、參考文件、目錄檔加 2 支小程式共 20 個檔，逐檔核對指紋；手冊列出的 662 個技能非寶妹審查） |
 
 ## 怎麼用
 1. 點上面的安裝檔 → 右上角「Download raw file」下載。
