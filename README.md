@@ -22,6 +22,7 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #017 | [video-code-studio 影片技能總覽](https://github.com/zhenbai123/GPT-code-video-skills)（MIT 授權） | [寶妹一鍵安裝_video-code-studio.cmd](017_video_code_studio/寶妹一鍵安裝_video-code-studio.cmd) | `ef323ef`（寶妹審查過的版本；說明、參考文件、目錄檔加 2 支小程式共 20 個檔，逐檔核對指紋；手冊列出的 662 個技能非寶妹審查） |
 | #018 | [text-to-collage 文字拼貼封面](https://github.com/ChefZihengChen/text-to-collage)（MIT 授權） | [寶妹一鍵安裝_text-to-collage.cmd](018_text_to_collage/寶妹一鍵安裝_text-to-collage.cmd) | `d5b87cf`（寶妹審查過的版本；技能資料夾 52 檔，逐檔核對 SHA256；使用時需 Python 與連網） |
 | #019 | [deslop 去 AI 味](https://github.com/vibeeval/deslop)（MIT 授權） | [寶妹一鍵安裝_deslop.cmd](019_deslop/寶妹一鍵安裝_deslop.cmd) | `5d85044`（寶妹審查過的版本） |
+| #020 | [kinetic2d 二點五 D 角色](https://github.com/leozanee/kinetic2d-skill)（MIT 授權） | [寶妹一鍵安裝_kinetic2d.cmd](020_kinetic2d/寶妹一鍵安裝_kinetic2d.cmd) | `85c1f4f`（寶妹審查過的版本；技能資料夾 20 檔，逐檔核對 SHA256；使用時需 Python 3.10 以上、出圖模型與配套工作台，非寶妹審查） |
 
 ## 怎麼用
 1. 點上面的安裝檔 → 右上角「Download raw file」下載。
