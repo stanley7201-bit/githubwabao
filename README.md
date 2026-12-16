@@ -24,6 +24,7 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #019 | [deslop 去 AI 味](https://github.com/vibeeval/deslop)（MIT 授權） | [寶妹一鍵安裝_deslop.cmd](019_deslop/寶妹一鍵安裝_deslop.cmd) | `5d85044`（寶妹審查過的版本） |
 | #020 | [kinetic2d 二點五 D 角色](https://github.com/leozanee/kinetic2d-skill)（MIT 授權） | [寶妹一鍵安裝_kinetic2d.cmd](020_kinetic2d/寶妹一鍵安裝_kinetic2d.cmd) | `85c1f4f`（寶妹審查過的版本；技能資料夾 20 檔，逐檔核對 SHA256；使用時需 Python 3.10 以上、出圖模型與配套工作台，非寶妹審查） |
 | #021 | [Anyone3D 立體人像](https://github.com/CharlieDreemur/Anyone3D)（MIT 授權） | [寶妹一鍵安裝_anyone3d.cmd](021_anyone3d/寶妹一鍵安裝_anyone3d.cmd) | `a93933c`（寶妹審查過的版本；技能資料夾 25 檔，逐檔核對 SHA256；使用時需 Blender、Python、畫圖模型；選用的建模服務會上網，非寶妹審查） |
+| #022 | [Atlas 程式碼地圖](https://github.com/papapitufo/atlas)（MIT 授權） | [寶妹一鍵安裝_atlas.cmd](022_atlas/寶妹一鍵安裝_atlas.cmd) | `1c027e4`（寶妹審查過的版本；技能資料夾 4 檔，逐檔核對 SHA256；使用時需 Node 20 以上與 git；只裝技能本體、不裝自動紀錄功能；產生的網頁開啟時會連外載入字型與圖表程式，非寶妹審查） |
 
 ## 怎麼用
 1. 點上面的安裝檔 → 右上角「Download raw file」下載。
