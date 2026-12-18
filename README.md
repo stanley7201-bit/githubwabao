@@ -27,6 +27,7 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #022 | [Atlas 程式碼地圖](https://github.com/papapitufo/atlas)（MIT 授權） | [寶妹一鍵安裝_atlas.cmd](022_atlas/寶妹一鍵安裝_atlas.cmd) | `1c027e4`（寶妹審查過的版本；技能資料夾 4 檔，逐檔核對 SHA256；使用時需 Node 20 以上與 git；只裝技能本體、不裝自動紀錄功能；產生的網頁開啟時會連外載入字型與圖表程式，非寶妹審查） |
 | #023 | [Paper Review & Digest 論文審讀](https://github.com/grimesprg/Paper-Review-And-Digest)（MIT 授權） | [寶妹一鍵安裝_paper-review.cmd](023_paper/寶妹一鍵安裝_paper-review.cmd) | `2cf8c91`（寶妹審查過的版本；2 個技能共 8 檔，逐檔核對 SHA256；算分小工具不上網，查文獻連 CrossRef；不裝連 Elsevier 的那支程式；使用前要自己複製設定檔；偏醫學論文） |
 | #024 | [blender-anything 影片變三 D 場景](https://github.com/TiElixir/blender-anything)（MIT 授權） | [寶妹一鍵安裝_blender-anything.cmd](024_blender/寶妹一鍵安裝_blender-anything.cmd) | `25be821`（寶妹審查過的版本；技能資料夾 16 檔，逐檔核對 SHA256；只呼叫 ffmpeg 與選用的本機 RealityScan；使用前要另裝 Blender 5、ffmpeg、numpy／scipy／pillow） |
+| #025 | [creator-distill 創作者大腦](https://github.com/n4wmachine/creator-distill)（MIT 授權） | [寶妹一鍵安裝_creator-distill.cmd](025_creator/寶妹一鍵安裝_creator-distill.cmd) | `ff97910`（寶妹審查過的版本；2 個技能共 9 檔，逐檔核對 SHA256；只呼叫 yt-dlp；使用前要另裝 Python 3.10 以上與 yt-dlp） |
 
 ## 怎麼用
 1. 點上面的安裝檔 → 右上角「Download raw file」下載。
