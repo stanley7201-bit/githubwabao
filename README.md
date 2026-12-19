@@ -29,6 +29,7 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #024 | [blender-anything 影片變三 D 場景](https://github.com/TiElixir/blender-anything)（MIT 授權） | [寶妹一鍵安裝_blender-anything.cmd](024_blender/寶妹一鍵安裝_blender-anything.cmd) | `25be821`（寶妹審查過的版本；技能資料夾 16 檔，逐檔核對 SHA256；只呼叫 ffmpeg 與選用的本機 RealityScan；使用前要另裝 Blender 5、ffmpeg、numpy／scipy／pillow） |
 | #025 | [creator-distill 創作者大腦](https://github.com/n4wmachine/creator-distill)（MIT 授權） | [寶妹一鍵安裝_creator-distill.cmd](025_creator/寶妹一鍵安裝_creator-distill.cmd) | `ff97910`（寶妹審查過的版本；2 個技能共 9 檔，逐檔核對 SHA256；只呼叫 yt-dlp；使用前要另裝 Python 3.10 以上與 yt-dlp） |
 | #026 | [quant-trading-math 量化交易數學](https://github.com/51bodila/quant-trading-math)（MIT 授權） | [寶妹一鍵安裝_quant-trading-math.cmd](026_quant/寶妹一鍵安裝_quant-trading-math.cmd) | `19e5237`（寶妹審查過的版本；27 個檔，逐檔核對 SHA256；另需 Python 與 numpy、scipy；只做教學，非投資建議） |
+| #027 | [gamedev-craft 遊戲開發技能包](https://github.com/ndragun92/gamedev-craft)（MIT 授權） | [寶妹一鍵安裝_gamedev-craft.cmd](027_gamedev/寶妹一鍵安裝_gamedev-craft.cmd) | `81f8576`（寶妹審查過的版本；20 個技能共 20 檔純文字說明，逐檔核對 SHA256；說明為英文；不需另裝程式） |
 ## 怎麼用
 1. 點上面的安裝檔 → 右上角「Download raw file」下載。
 2. 下載後點兩下執行。Windows 跳出「Windows 已保護您的電腦」時，按「其他資訊」→「仍要執行」。
