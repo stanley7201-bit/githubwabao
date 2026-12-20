@@ -30,7 +30,8 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #025 | [creator-distill 創作者大腦](https://github.com/n4wmachine/creator-distill)（MIT 授權） | [寶妹一鍵安裝_creator-distill.cmd](025_creator/寶妹一鍵安裝_creator-distill.cmd) | `ff97910`（寶妹審查過的版本；2 個技能共 9 檔，逐檔核對 SHA256；只呼叫 yt-dlp；使用前要另裝 Python 3.10 以上與 yt-dlp） |
 | #026 | [quant-trading-math 量化交易數學](https://github.com/51bodila/quant-trading-math)（MIT 授權） | [寶妹一鍵安裝_quant-trading-math.cmd](026_quant/寶妹一鍵安裝_quant-trading-math.cmd) | `19e5237`（寶妹審查過的版本；27 個檔，逐檔核對 SHA256；另需 Python 與 numpy、scipy；只做教學，非投資建議） |
 | #027 | [gamedev-craft 遊戲開發技能包](https://github.com/ndragun92/gamedev-craft)（MIT 授權） | [寶妹一鍵安裝_gamedev-craft.cmd](027_gamedev/寶妹一鍵安裝_gamedev-craft.cmd) | `81f8576`（寶妹審查過的版本；20 個技能共 20 檔純文字說明，逐檔核對 SHA256；說明為英文；不需另裝程式） |
-| #028 | [awesome-tested-design-skills 設計技能實測目錄](https://github.com/komako-workshop/awesome-tested-design-skills)（MIT 授權） | [寶妹一鍵安裝_設計技能顧問.cmd](028_design/寶妹一鍵安裝_設計技能顧問.cmd) | `950948e`（寶妹審查過的版本；只裝「選技能小幫手」1 個檔，逐檔核對 SHA256；說明為英文；使用時會連網讀一份公開資料包，只推薦、不替你裝別的技能） |
+| #028 | [awesome-tested-design-skills 設計技能實測目錄](https://github.com/komako-workshop/awesome-tested-design-skills)（MIT 授權） | [寶妹一鍵安裝_設計技能顧問.cmd](028_design/寶妹一鍵安裝_設計技能顧問.cmd) | `950948e`（寶妹審查過的版本；只裝「選技能小幫手」1 個檔，逐檔核對 SHA256；說明為英文；使用時會連網讀一份公開資料包，只推薦、不
+| #029 | [marketingskills 宣傳技能包](https://github.com/coreyhaines31/marketingskills)（MIT 授權） | [寶妹一鍵安裝_行銷技能包.cmd](029_marketing/寶妹一鍵安裝_行銷技能包.cmd) | `90606af`（寶妹審查過的版本；只裝寶妹精選的 10 個技能、共 48 個純文字說明檔，不裝任何程式，逐檔核對 SHA256；說明為英文；作者倉庫另有合作推廣，安裝檔裡沒有） |替你裝別的技能） |
 ## 怎麼用
 1. 點上面的安裝檔 → 右上角「Download raw file」下載。
 2. 下載後點兩下執行。Windows 跳出「Windows 已保護您的電腦」時，按「其他資訊」→「仍要執行」。
