@@ -34,6 +34,7 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #029 | [marketingskills 宣傳技能包](https://github.com/coreyhaines31/marketingskills)（MIT 授權） | [寶妹一鍵安裝_行銷技能包.cmd](029_marketing/寶妹一鍵安裝_行銷技能包.cmd) | `90606af`（寶妹審查過的版本；只裝寶妹精選的 10 個技能、共 48 個純文字說明檔，不裝任何程式，逐檔核對 SHA256；說明為英文；作者倉庫另有合作推廣，安裝檔裡沒有） |替你裝別的技能） |
 | #030 | [car-negotiation-skill 買車議價](https://github.com/IdentityCop/car-negotiation-skill)（MIT 授權） | [寶妹一鍵安裝_買車議價技能包.cmd](030_car/寶妹一鍵安裝_買車議價技能包.cmd) | `66a30c6`（寶妹審查過的版本；只裝 3 個文字說明檔，內容以美國買車流程為主） |
 | #036 | [skillblock 抓推銷](https://github.com/chen9965/skillblock)（MIT 授權） | [寶妹一鍵安裝_技能廣告偵測技能.cmd](036_skillblock/寶妹一鍵安裝_技能廣告偵測技能.cmd) | `58bbed9`（寶妹審查過的版本；只裝 4 個文字說明檔，判斷靠你的 AI，結果要自己再看一眼） |
+| #037 | [project-blueprint 專案藍圖](https://github.com/ZeeMaicee/project-blueprint)（MIT 授權） | [寶妹一鍵安裝_專案藍圖技能.cmd](037_blueprint/寶妹一鍵安裝_專案藍圖技能.cmd) | `132987c`（寶妹審查過的版本；只裝 SKILL.md 加 references 共 56 個文字說明檔，原作者附的 perl／sh 檢查腳本不裝；文件很多，小專案可用精簡模式） |
 ## 怎麼用
 1. 點上面的安裝檔 → 右上角「Download raw file」下載。
 2. 下載後點兩下執行。Windows 跳出「Windows 已保護您的電腦」時，按「其他資訊」→「仍要執行」。
