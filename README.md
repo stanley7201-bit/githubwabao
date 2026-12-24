@@ -37,6 +37,7 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #037 | [project-blueprint 專案藍圖](https://github.com/ZeeMaicee/project-blueprint)（MIT 授權） | [寶妹一鍵安裝_專案藍圖技能.cmd](037_blueprint/寶妹一鍵安裝_專案藍圖技能.cmd) | `132987c`（寶妹審查過的版本；只裝 SKILL.md 加 references 共 56 個文字說明檔，原作者附的 perl／sh 檢查腳本不裝；文件很多，小專案可用精簡模式） |
 | #038 | [google/skills 找技能（finding-google-skills）](https://github.com/google/skills)（Apache-2.0 授權） | [寶妹一鍵安裝_Google技能偵探.cmd](038_googleskills/寶妹一鍵安裝_Google技能偵探.cmd) | `1e081a7`（寶妹審查過的版本；只裝 1 個 SKILL.md 文字說明檔，整個倉庫不裝；技能用時會連網抓 Google 公開的技能目錄，推薦的都是 Google 產品） |
 | #039 | [multi-model-cheat-codes 多模型搭配小抄](https://github.com/51bodila/multi-model-cheat-codes)（MIT 授權） | [寶妹一鍵安裝_多模型小抄.cmd](039_multimodel/寶妹一鍵安裝_多模型小抄.cmd) | `cc9505b`（寶妹審查過的版本；只裝 38 個文字／設定範例檔到使用者資料夾，不裝程式、不改任何設定；Gemini 範例腳本不裝；文件為英文，模型名稱與方案常變，用前要對官方文件） |
+| #040 | [3DWorldBuilding.skill 3D 世界搭建](https://github.com/Newzil-git/3DWorldBuilding.skill)（MIT 授權） | [寶妹一鍵安裝_3D世界搭建.cmd](040_3dworld/寶妹一鍵安裝_3D世界搭建.cmd) | `240120d`（寶妹審查過的版本；只裝 11 個檔：說明文件加 1 支 Blender 場景檢查小工具，要先自己裝好 Blender；小工具無網路、無子程序） |
 ## 怎麼用
 1. 點上面的安裝檔 → 右上角「Download raw file」下載。
 2. 下載後點兩下執行。Windows 跳出「Windows 已保護您的電腦」時，按「其他資訊」→「仍要執行」。
