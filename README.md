@@ -40,6 +40,7 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #040 | [3DWorldBuilding.skill 3D 世界搭建](https://github.com/Newzil-git/3DWorldBuilding.skill)（MIT 授權） | [寶妹一鍵安裝_3D世界搭建.cmd](040_3dworld/寶妹一鍵安裝_3D世界搭建.cmd) | `240120d`（寶妹審查過的版本；只裝 11 個檔：說明文件加 1 支 Blender 場景檢查小工具，要先自己裝好 Blender；小工具無網路、無子程序） |
 | #041 | [ui-ux-pro-max-skill 介面設計技能包](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)（MIT 授權） | [寶妹一鍵安裝_介面設計技能.cmd](041_uiux/寶妹一鍵安裝_介面設計技能.cmd) | `ac91467`（寶妹審查過的版本；只裝 48 個檔：設計資料庫加 5 支 Python 查詢小工具，要先自己裝好 Python；小工具只用內建功能、無網路、無子程序） |
 | #042 | [paywall-expert 訂閱定價技能包](https://github.com/adaptyteam/paywall-expert)（MIT 授權） | [寶妹一鍵安裝_訂閱定價技能.cmd](042_paywall/寶妹一鍵安裝_訂閱定價技能.cmd) | `403a53c`（寶妹審查過的版本；只裝 9 個檔：定價判斷說明加 1 支 Python 計算小工具，要先自己裝好 Python；小工具只用內建功能、無網路、無子程序） |
+| #043 | [last-1-year 年度回顧技能包](https://github.com/Neeeophytee/last-1-year)（MIT 授權） | [寶妹一鍵安裝_年度回顧技能.cmd](043_lastyear/寶妹一鍵安裝_年度回顧技能.cmd) | `725ac18`（寶妹審查過的版本；只裝 14 個檔：13 個年度回顧小技能的說明文件加授權檔，沒有程式）
 ## 怎麼用
 1. 點上面的安裝檔 → 右上角「Download raw file」下載。
 2. 下載後點兩下執行。Windows 跳出「Windows 已保護您的電腦」時，按「其他資訊」→「仍要執行」。
