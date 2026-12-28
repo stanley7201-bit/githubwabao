@@ -44,6 +44,7 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #044 | [demolab 網頁設計技能](https://github.com/google-gemini/demolab)（Apache-2.0 授權） | [寶妹一鍵安裝_網頁設計技能.cmd](044_demolab/寶妹一鍵安裝_網頁設計技能.cmd) | `19edd06`（寶妹審查過的版本；只裝 2 個檔：gemini-frontend-design 說明文件加授權檔，無程式） |
 | #045 | [insight-research-skills 研究技能](https://github.com/CaoGongce02/insight-research-skills)（Apache-2.0 授權） | [寶妹一鍵安裝_研究技能.cmd](045_insight/寶妹一鍵安裝_研究技能.cmd) | `bb8bcee`（寶妹審查過的版本；只裝 11 個檔：7 個研究技能的說明文件，不裝程式；簡體中文） |
 | #048 | [cinematic-scroll 電影感宣傳畫面技能](https://github.com/Motionsites-AI/cinematic-scroll)（MIT 授權） | [寶妹一鍵安裝_電影感網頁技能.cmd](048_cinescroll/寶妹一鍵安裝_電影感網頁技能.cmd) | `31a0f83`（寶妹審查過的版本；只裝 15 個檔：技能說明文件加 10 份範例提示詞加 1 個小程式 scrub.js；內容為英文；做出的網頁開啟時會從 unpkg 載入影片解碼程式） |
+| #049 | [linkedin-skills 領英個人檔案健檢技能](https://github.com/sergebulaev/linkedin-skills)（MIT 授權） | [寶妹一鍵安裝_領英個人檔案健檢技能.cmd](049_linkedin/寶妹一鍵安裝_領英個人檔案健檢技能.cmd) | `690673a`（寶妹審查過的版本；只裝 9 個檔：1 個技能（純說明文件、無程式）加 2 份共用說明；內容為英文；要把個人檔案文字貼給它，它讀不到網址） |
 ## 怎麼用
 1. 點上面的安裝檔 → 右上角「Download raw file」下載。
 2. 下載後點兩下執行。Windows 跳出「Windows 已保護您的電腦」時，按「其他資訊」→「仍要執行」。
