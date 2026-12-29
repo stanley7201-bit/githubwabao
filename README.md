@@ -46,6 +46,7 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #048 | [cinematic-scroll 電影感宣傳畫面技能](https://github.com/Motionsites-AI/cinematic-scroll)（MIT 授權） | [寶妹一鍵安裝_電影感網頁技能.cmd](048_cinescroll/寶妹一鍵安裝_電影感網頁技能.cmd) | `31a0f83`（寶妹審查過的版本；只裝 15 個檔：技能說明文件加 10 份範例提示詞加 1 個小程式 scrub.js；內容為英文；做出的網頁開啟時會從 unpkg 載入影片解碼程式） |
 | #049 | [linkedin-skills 領英個人檔案健檢技能](https://github.com/sergebulaev/linkedin-skills)（MIT 授權） | [寶妹一鍵安裝_領英個人檔案健檢技能.cmd](049_linkedin/寶妹一鍵安裝_領英個人檔案健檢技能.cmd) | `690673a`（寶妹審查過的版本；只裝 9 個檔：1 個技能（純說明文件、無程式）加 2 份共用說明；內容為英文；要把個人檔案文字貼給它，它讀不到網址） |
 | #050 | [not-just-x 去AI味潤稿技能](https://github.com/farrashaykar/not-just-x)（MIT 授權） | [寶妹一鍵安裝_去AI味潤稿技能.cmd](050_notjustx/寶妹一鍵安裝_去AI味潤稿技能.cmd) | `b1597f1`（寶妹審查過的版本；只裝 56 個檔：1 個技能（純說明文件、無程式）；說明為英文，可處理中文、英文、印尼文；作者另附的檢查程式需要 Node，寶妹沒裝） |
+| #051 | [and-then-but 故事結構技能](https://github.com/noahmorriz/and-then-but)（MIT 授權） | [寶妹一鍵安裝_故事結構技能.cmd](051_andthenbut/寶妹一鍵安裝_故事結構技能.cmd) | `c3c04e9`（寶妹審查過的版本；只裝 1 個檔：1 個技能（純說明文件、無程式）；說明為英文，用中文貼內容它也看得懂） |
 ## 怎麼用
 1. 點上面的安裝檔 → 右上角「Download raw file」下載。
 2. 下載後點兩下執行。Windows 跳出「Windows 已保護您的電腦」時，按「其他資訊」→「仍要執行」。
