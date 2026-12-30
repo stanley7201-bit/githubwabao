@@ -48,6 +48,7 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #050 | [not-just-x 去AI味潤稿技能](https://github.com/farrashaykar/not-just-x)（MIT 授權） | [寶妹一鍵安裝_去AI味潤稿技能.cmd](050_notjustx/寶妹一鍵安裝_去AI味潤稿技能.cmd) | `b1597f1`（寶妹審查過的版本；只裝 56 個檔：1 個技能（純說明文件、無程式）；說明為英文，可處理中文、英文、印尼文；作者另附的檢查程式需要 Node，寶妹沒裝） |
 | #051 | [and-then-but 故事結構技能](https://github.com/noahmorriz/and-then-but)（MIT 授權） | [寶妹一鍵安裝_故事結構技能.cmd](051_andthenbut/寶妹一鍵安裝_故事結構技能.cmd) | `c3c04e9`（寶妹審查過的版本；只裝 1 個檔：1 個技能（純說明文件、無程式）；說明為英文，用中文貼內容它也看得懂） |
 | #054 | [gamedev 遊戲畫面優化技能](https://github.com/Serion89/gamedev)（MIT 授權） | [寶妹一鍵安裝_遊戲畫面技能.cmd](054_gamedev/寶妹一鍵安裝_遊戲畫面技能.cmd) | `659f968`（寶妹審查過的版本；只裝 12 份純說明文件，逐檔核對 SHA256；不裝作者附的腳本） |
+| #055 | [grill-me 想法追問技能](https://github.com/mattpocock/skills)（MIT 授權） | [寶妹一鍵安裝_想法追問技能.cmd](055_grillme/寶妹一鍵安裝_想法追問技能.cmd) | `558baad`（寶妹審查過的版本；只裝 2 份純說明文件，沒有程式） |
 ## 怎麼用
 1. 點上面的安裝檔 → 右上角「Download raw file」下載。
 2. 下載後點兩下執行。Windows 跳出「Windows 已保護您的電腦」時，按「其他資訊」→「仍要執行」。
