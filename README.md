@@ -51,6 +51,7 @@ YouTube／臉書「GitHub挖寶屋」每集介紹的 AI 技能包，寶妹幫你
 | #055 | [grill-me 想法追問技能](https://github.com/mattpocock/skills)（MIT 授權） | [寶妹一鍵安裝_想法追問技能.cmd]
 | #056 | [elemental-agent-skills 原則三件套](https://github.com/frankchu91/elemental-agent-skills)（MIT 授權） | [寶妹一鍵安裝_原則三件套.cmd](056_elemental/寶妹一鍵安裝_原則三件套.cmd) | `668772f`（寶妹審查過的版本；3 個技能加一支只用內建功能的檢查程式） |(055_grillme/寶妹一鍵安裝_想法追問技能.cmd) | `558baad`（寶妹審查過的版本；只裝 2 份純說明文件，沒有程式） |
 | #057 | [superpowers 完成前先驗證](https://github.com/obra/superpowers)（MIT 授權） | [寶妹一鍵安裝_完成前先驗證.cmd](057_verify/寶妹一鍵安裝_完成前先驗證.cmd) | `522986d`（寶妹審查過的版本；只裝 1 份說明文件，沒有程式、不連網） |
+| #060 | [fabrika 老實對手技能 spar](https://github.com/smixs/fabrika)（Apache-2.0 授權） | [寶妹一鍵安裝_老實對手技能.cmd](060_spar/寶妹一鍵安裝_老實對手技能.cmd) | `7d193f0`（寶妹審查過的版本；只裝 1 份純說明文件，沒有程式、不連網；說明為英文）|
 | #058 | [dev-skills 用最直白的話解釋](https://github.com/coder-xieshijie/dev-skills)（MIT 授權） | [寶妹一鍵安裝_用最直白的話解釋.cmd](058_explain/寶妹一鍵安裝_用最直白的話解釋.cmd) | `15d5adf`（寶妹審查過的版本；只裝 1 份說明文件，沒有程式、不連網） |
 | #059 | [ux-playbook 介面設計手冊](https://github.com/mys1erious/ux-playbook)（MIT 授權） | [寶妹一鍵安裝_介面設計手冊.cmd](059_uxplaybook/寶妹一鍵安裝_介面設計手冊.cmd) | `0fd978b`（寶妹審查過的版本；只裝 9 份純說明文件，沒有程式、不連網；說明為英文）|
 ## 怎麼用
